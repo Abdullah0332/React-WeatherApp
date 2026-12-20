@@ -10,7 +10,7 @@ import './App.css';
 import "weather-icons/css/weather-icons.css";
 
 // API from https://openweathermap.org
-const API_KEY="a399e40025b9a42decd78d20ad5185f6";
+const API_KEY=process.env.REACT_APP_OPENWEATHER_API_KEY;
 
 const weatherIcon = {
   Thunderstorm: "wi-thunderstorm",

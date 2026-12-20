@@ -36,7 +36,7 @@ The development server runs at http://localhost:3000.
 
 ## Configuration
 
-The app needs an OpenWeatherMap API key. It is read from the `API_KEY` constant in `src/App.js`, not from an environment variable, so replace that value with your own key.
+The app needs an OpenWeatherMap API key. Copy `.env.example` to `.env` and set `REACT_APP_OPENWEATHER_API_KEY`. The key becomes part of the browser bundle.
 
 ## Status and limitations
 
